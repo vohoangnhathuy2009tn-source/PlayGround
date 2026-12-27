@@ -37,7 +37,7 @@ run_timed 'write deployment metadata' node -e '
   const fs = require("node:fs");
   const path = "/home/runner/work/_temp/omgithub-web/deployment-output.json";
   const value = { project: process.argv[1], directory: process.argv[2] };
-  fs.writeFileSync(path, `${JSON.stringify(value)}\\n`);
+  fs.writeFileSync(path, `${JSON.stringify(value)}\n`);
 ' "$PROJECT_DIR" "$static_dir"
 
 if [[ ! -f "$static_dir/index.html" ]]; then
